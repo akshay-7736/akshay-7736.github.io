@@ -21,3 +21,5 @@ The site opens in English by default. Use the button at the top right to switch 
 Built with HTML, CSS, and JavaScript and published with GitHub Pages. Licensed under the [MIT License](LICENSE).
 
 The high-resolution Beijing Institute of Technology seal used in Experiences comes from the [university logo collection](https://urongda.com/logos/4111010007) and was checked against the [university's own seal](https://www.bit.edu.cn/gbxxgk/dqgz_sjb/a173964.htm).
+
+The Tsinghua University seal in Experiences is from the [official visual identity page](https://vi.tsinghua.edu.cn/gk/xxbz/xh.htm); the page frames the university's original image around its seal without changing its proportions.

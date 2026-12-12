@@ -606,18 +606,19 @@ img {
 
 .experience-item {
 	display: grid;
-	grid-template-columns: 100px minmax(0, 1fr);
+	grid-template-columns: 140px minmax(0, 1fr);
 	align-items: center;
-	column-gap: 1.2em;
+	column-gap: 2em;
 }
 
 .experience-logo {
+	--seal-box-size: 140px;
 	position: relative;
 	display: flex;
 	align-items: center;
 	justify-content: center;
-	width: 100px;
-	height: 100px;
+	width: var(--seal-box-size);
+	height: var(--seal-box-size);
 	box-sizing: border-box;
 	overflow: hidden;
 	border: 2px solid transparent;
@@ -628,9 +629,16 @@ img {
 
 .experience-logo img {
 	display: block;
-	width: 90px;
-	height: 90px;
+	width: calc(var(--seal-box-size) - 8px);
+	height: calc(var(--seal-box-size) - 8px);
 	object-fit: contain;
+}
+
+.experience-logo-tsinghua img {
+	flex: none;
+	max-width: none;
+	width: calc(var(--seal-box-size) * 3.08);
+	height: calc(var(--seal-box-size) * 1.32);
 }
 
 .experience-logo::before {
@@ -762,18 +770,12 @@ div#toptitle h1, #layout-content div#toptitle h1 {
 	}
 
 	.experience-item {
-		grid-template-columns: 86px minmax(0, 1fr);
+		grid-template-columns: 96px minmax(0, 1fr);
 		column-gap: 0.9em;
 	}
 
 	.experience-logo {
-		width: 86px;
-		height: 86px;
-	}
-
-	.experience-logo img {
-		width: 76px;
-		height: 76px;
+		--seal-box-size: 96px;
 	}
 }
 
