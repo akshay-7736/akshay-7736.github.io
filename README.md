@@ -8,7 +8,7 @@ This repository contains the bilingual academic homepage of **Junjie Han (韩俊
 
 ## Website / 网站内容
 
-- **Home / 首页:** Biography, news, academic performance, honors, research interests, and selected courses / 个人简介、动态、学业成绩、荣誉、研究兴趣及主要课程。
+- **Home / 首页:** Biography, experiences, news, academic performance, honors, research interests, and selected courses / 个人简介、经历、动态、学业成绩、荣誉、研究兴趣及主要课程。
 - **Publications / 论文:** Sections for conference papers and preprints or working papers; content is forthcoming / 会议论文、预印本与工作论文栏目，待后续更新。
 - **Research / 科研:** Reserved for research updates / 科研内容栏目，待后续更新。
 - **Awards / 竞赛获奖:** Mathematical modeling and mathematics competition awards / 数学建模与数学竞赛奖项。
@@ -19,3 +19,5 @@ The site opens in English by default. Use the button at the top right to switch 
 网站默认显示英文。点击页面右上角的按钮可切换为中文，语言选择会在页面之间保留。首页的两张照片每 10 秒轮换一次。
 
 Built with HTML, CSS, and JavaScript and published with GitHub Pages. Licensed under the [MIT License](LICENSE).
+
+The high-resolution Beijing Institute of Technology seal used in Experiences comes from the [university logo collection](https://urongda.com/logos/4111010007) and was checked against the [university's own seal](https://www.bit.edu.cn/gbxxgk/dqgz_sjb/a173964.htm).
